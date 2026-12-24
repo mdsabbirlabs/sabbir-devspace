@@ -1,0 +1,2 @@
+import ProjectCard from './ProjectCard'
+export default function ProjectGrid({title,repos,columns,empty}){return <section className="space-y-5"><div className="flex items-end justify-between gap-4"><div><p className="eyebrow">Selected work</p><h2 className="section-title mt-2">{title}</h2></div><span className="text-xs muted">{repos.length.toString().padStart(2,'0')} projects</span></div>{repos.length?<div className={`grid gap-4 ${columns?'sm:grid-cols-2':''}`}>{repos.map(r=><ProjectCard key={r.id} r={r}/>)}</div>:<p className="card p-7 text-sm muted">{empty}</p>}</section>}

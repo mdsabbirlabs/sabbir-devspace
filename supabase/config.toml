@@ -1,0 +1,3 @@
+[functions.sync-github-repos]
+# The function does its own auth: cron secret or admin JWT.
+verify_jwt = false
